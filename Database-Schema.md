@@ -1,6 +1,6 @@
 ## New
-<img width="1275" alt="Screen Shot 2022-08-03 at 12 56 23 PM" src="https://user-images.githubusercontent.com/96600317/182697596-38f5c283-a11e-4ac9-8605-506dd4213ef4.png">
 
+<img width="1354" alt="Screen Shot 2022-08-03 at 12 58 24 PM" src="https://user-images.githubusercontent.com/96600317/182697953-002a892b-a221-4f93-ba90-db11bcd9cb96.png">
 
 
 ## Old 
