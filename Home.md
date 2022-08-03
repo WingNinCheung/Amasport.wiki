@@ -1,4 +1,4 @@
-Welcome to the AmaSport wiki!
+Welcome to the Amasport wiki!
 
 
 ## [Feature List](https://github.com/WingNinCheung/Amasport/wiki/Feature-List)
