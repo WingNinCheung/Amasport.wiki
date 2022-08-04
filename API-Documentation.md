@@ -16,7 +16,7 @@
 
 - To post a review
 
-  - POST /api/reviews/:id
+  - POST /api/reviews/:id/add
 
 - To delete a review
 
